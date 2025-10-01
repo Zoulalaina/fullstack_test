@@ -59,7 +59,13 @@ fullstack_test/
 
 ## ▶️ Installation & Lancement (copier et coller)
 
-### 1. Frontend (Next.js)
+### 1. Clonez le projet
+```bash
+git clone https://github.com/Zoulalaina/fullstack_test.git
+cd fullstack_test
+```
+
+### 2. Frontend (Next.js)
 ```bash
 cd frontend
 npm install
@@ -67,7 +73,7 @@ npm run dev
 ```
 👉 Accès sur [http://localhost:3000](http://localhost:3000)
 
-### 2. Backend (FastAPI)
+### 3. Backend (FastAPI)
 ```bash
 cd python_service
 python -m venv venv

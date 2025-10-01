@@ -35,7 +35,7 @@ fullstack_test/
 │       ├── data/
 │       │   └── articles.json         # Données des articles (15 entrées)
 │       └── lib/
-│           └── articles.js           # Fonctions utilitaires (optionnel)
+│           └── articles.js           
 │
 ├── python-service/            # Micro-service FastAPI
 │   ├── requirements.txt

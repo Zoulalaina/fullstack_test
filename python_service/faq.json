@@ -1,0 +1,77 @@
+[
+  {
+    "id": "faq#ebitda",
+    "q": "Qu’est-ce que l’EBITDA ?",
+    "a": "L’EBITDA est un indicateur de performance opérationnelle avant intérêts, impôts, dépréciations et amortissements."
+  },
+  {
+    "id": "faq#marge-brute",
+    "q": "À quoi sert la marge brute ?",
+    "a": "La marge brute mesure la part du chiffre d’affaires restant après le coût des ventes, utile pour suivre la performance commerciale."
+  },
+  {
+    "id": "faq#flux-tresorerie",
+    "q": "Qu’est-ce que les flux de trésorerie ?",
+    "a": "Les flux de trésorerie représentent les entrées et sorties d’argent, essentiels pour évaluer la liquidité d’une entreprise."
+  },
+  {
+    "id": "faq#endettement",
+    "q": "Comment interpréter l’endettement d’une entreprise ?",
+    "a": "L’endettement mesure la dépendance d’une entreprise aux financements externes ; un ratio trop élevé peut être risqué."
+  },
+  {
+    "id": "faq#chiffre-affaires",
+    "q": "Qu’est-ce que le chiffre d’affaires ?",
+    "a": "Le chiffre d’affaires correspond à la somme des ventes de biens ou services d’une entreprise sur une période donnée."
+  },
+  {
+    "id": "faq#ratios-financiers",
+    "q": "Quels sont les principaux ratios financiers ?",
+    "a": "Les plus utilisés sont le ratio de liquidité, le ratio d’endettement, la rentabilité financière et le PER."
+  },
+  {
+    "id": "faq#rentabilite",
+    "q": "Quelle est la différence entre rentabilité économique et financière ?",
+    "a": "La rentabilité économique mesure la performance des actifs, tandis que la rentabilité financière mesure celle des capitaux propres."
+  },
+  {
+    "id": "faq#tresorerie-disponible",
+    "q": "Qu’est-ce que la trésorerie disponible ?",
+    "a": "C’est le solde de liquidité dont dispose une entreprise après avoir couvert ses besoins de financement à court terme."
+  },
+  {
+    "id": "faq#croissance",
+    "q": "Quelle est la différence entre croissance organique et externe ?",
+    "a": "La croissance organique vient du développement interne (ventes, nouveaux produits), la croissance externe des fusions/acquisitions."
+  },
+  {
+    "id": "faq#dividendes",
+    "q": "Qu’est-ce qu’un dividende ?",
+    "a": "Le dividende est la part du bénéfice distribuée aux actionnaires, décidée en assemblée générale."
+  },
+  {
+    "id": "faq#capitalisation-boursiere",
+    "q": "Qu’est-ce que la capitalisation boursière ?",
+    "a": "C’est la valeur de marché totale d’une entreprise cotée, calculée par le cours de l’action multiplié par le nombre d’actions."
+  },
+  {
+    "id": "faq#per",
+    "q": "Qu’est-ce que le PER ?",
+    "a": "Le Price Earnings Ratio (PER) compare le prix d’une action au bénéfice net par action, indicateur de valorisation."
+  },
+  {
+    "id": "faq#amortissements",
+    "q": "À quoi servent les amortissements comptables ?",
+    "a": "Ils permettent de répartir le coût d’un actif sur sa durée d’utilisation et de refléter sa perte de valeur dans les comptes."
+  },
+  {
+    "id": "faq#charges",
+    "q": "Quelle est la différence entre charges fixes et variables ?",
+    "a": "Les charges fixes restent stables quel que soit le niveau d’activité, les charges variables évoluent avec la production."
+  },
+  {
+    "id": "faq#business-plan",
+    "q": "Qu’est-ce qu’un business plan financier ?",
+    "a": "Un business plan financier regroupe les prévisions de revenus, de coûts et d’investissements, et sert à convaincre des investisseurs."
+  }
+]
